@@ -26,7 +26,6 @@ def estimate_age_demo(image: Image.Image) -> int:
         if img_array.shape[2] == 3:  # RGB
             # Средний цвет
             avg_color = np.mean(img_array, axis=(0, 1))
-            # Предполагаем, что светлые тона = моложе
             skin_tone = np.mean(avg_color)
     else:
         # Черно-белое
