@@ -26,7 +26,7 @@
 Готовый к использованию веб-сервис с современным интерфейсом.
 
 **Особенности:**
-- 🚀 Live demo: [https://age-detection-api.up.railway.app](https://age-detection-api.up.railway.app)
+- 🚀 Live demo: [https://age-detection-api-production-3e80.up.railway.app/](https://age-detection-api-production-3e80.up.railway.app/)
 - 🎨 Интуитивный интерфейс с drag-and-drop
 - ☁️ Автоматический деплой на Railway
 - 📱 Адаптивный дизайн

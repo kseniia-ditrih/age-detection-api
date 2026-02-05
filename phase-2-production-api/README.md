@@ -1,7 +1,7 @@
 # Фаза 2: Production API
 
 ## Live Demo
-Сервис развернут на Railway: [https://age-detection-api.up.railway.app](https://age-detection-api.up.railway.app)
+Сервис развернут на Railway: [https://age-detection-api-production-3e80.up.railway.app](https://age-detection-api-production-3e80.up.railway.app)
 
 ## Цель
 Упаковать учебную модель в production-ready веб-сервис.
